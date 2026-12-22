@@ -1,0 +1,9 @@
+DEFAULT_MODEL = "deepseek-r1:latest"
+
+DEFAULT_TIMEOUT = 20
+DEFAULT_MAX_STEPS = 8
+
+MAX_PAGE_CHARS = 12000
+MAX_LINKS = 30
+
+USER_AGENT = "WebResearchAgent/1.0"
